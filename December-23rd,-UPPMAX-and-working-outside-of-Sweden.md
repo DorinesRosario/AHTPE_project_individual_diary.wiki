@@ -1,0 +1,1 @@
+Once I am outside of Sweden for the Holidays it is required a 2nd factor code to be possible to be connected to UPPMAX. The first request did not workout (on the 21st). Now, with a second request, the code is working fine. In the meanwhile, research is being made to pursue the next steps of the project.
