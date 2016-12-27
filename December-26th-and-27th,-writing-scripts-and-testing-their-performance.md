@@ -1,0 +1,5 @@
+Since it is a long process to originate the genome index, the job was several times cancelled due to time limit. In this way, I decided to divide the [several steps] (https://leonjessen.wordpress.com/2014/12/01/how-do-i-create-star-indices-using-the-newest-grch38-version-of-the-human-genome/) on the script in small tasks to run one by one to avoid this problem. 
+
+In the meanwhile, using the genome index already originated and saved on the main group project directory, the alignment of the reads respective to each sample in study is being performed. As well as the next steps, the counting of mapped reads using HTSEq. 
+
+Turning the time even more productive while waiting and consulting the performance of the running jobs, a bash script to directly run DESeq [calling R] (http://www.cureffi.org/2014/01/15/running-r-batch-mode-linux/) is being writing. 
