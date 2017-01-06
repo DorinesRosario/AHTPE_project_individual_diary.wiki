@@ -1,0 +1,3 @@
+On the last days I have been working on the scripts and since the improvement have been slow, I have not being writing diary entries just to mention it. Later I will upload all the scripts used in the project development organized by steps.
+
+Soon I am back in Stockholm and the group is organizing a meeting to better define which is the relevant information, data, methods etc to present on the poster and how this should be performed. In the meanwhile, ideas and suggestions for it have been exchanged within the group. 
