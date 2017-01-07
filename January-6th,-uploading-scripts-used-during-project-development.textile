@@ -37,20 +37,20 @@ STAR --runThreadN 8 --runMode genomeGenerate --genomeDir data/GRCh38/star_indice
 # script to run STAR to perform alignment of the datasets using the index genome file previously created
 
 # which the following parameters mean:
-# --runThreadN: number of threads
-# --genomeDir: genome index pathway
-# --readFilesIn: pathway to files with reads to be aligned, RNA-seq fastq files
-#  --readFilesCommand: un-compression parameter that will take the file name as input parameter, and sends the uncom- pressed output to stdout
-#  --outFileNamePrefix: directory pathway to the log and output files
-# --quantMode: with option "GeneCounts" it counts the number of reads per gene while mapping
-# --sjdbGTFtagExonParentGene: 
+#--runThreadN: number of threads
+#--genomeDir: genome index pathway
+#--readFilesIn: pathway to files with reads to be aligned, RNA-seq fastq files
+#--readFilesCommand: un-compression parameter that will take the file name as input parameter, and sends the uncom- pressed output to stdout
+#--outFileNamePrefix: directory pathway to the log and output files
+#--quantMode: with option "GeneCounts" it counts the number of reads per gene while mapping
+#--sjdbGTFtagExonParentGene: 
 
 
 module load bioinfo-tools
 module load star/2.5.0a
 module load FASTQC/0.11.5
 
-# cd to the directory where the data is (of course, use your own user name):
+#cd to the directory where the data is (of course, use your own user name):
 cd /home/dorines/project
 
 
@@ -65,7 +65,7 @@ STAR --runThreadN 8 --genomeDir /pica/h1/dorines/project --readFilesIn /proj/b20
 @
 #!/usr/bin/Rscript
 
-# R script to run DESeq
+#R script to run DESeq
 
 #source("http://www.bioconductor.org/biocLite.R")
 #biocLite("DESeq")
