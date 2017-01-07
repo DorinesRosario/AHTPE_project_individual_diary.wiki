@@ -1,5 +1,6 @@
 * To generate a genome index file GRCh38 using STAR: generate_genome_index_GRCh38_STAR.sh
 
+@
 #!/bin/bash
 
 mkdir myNGSdir
@@ -25,11 +26,12 @@ module load bioinfo-tools
 module load star
 
 STAR --runThreadN 8 --runMode genomeGenerate --genomeDir data/GRCh38/star_indices_overhang100/ --genomeFastaFiles data/GRCh38/sequence/GRCh38_r77.all.fa --sjdbGTFfile data/GRCh38/annotation/Homo_sapiens.GRCh38.77.gtf --sjdbOverhang 99
-
+@
 
 
 * Use STAR for mapping reads: STAR_mapping_ReadsDatasets.sh
 
+@
 #!/bin/bash
 
 # script to run STAR to perform alignment of the datasets using the index genome file previously created
@@ -54,12 +56,13 @@ cd /home/dorines/project
 
 # following parameters indications from STAR manual to run it
 STAR --runThreadN 8 --genomeDir /pica/h1/dorines/project --readFilesIn /proj/b2015354/INBOX/C.Williams_16_02/P5501_202/160914_AH3C3JBCXY/P5501_202_S5_L001_R1_001.fastq.gz --readFilesCommand zcat --outFileNamePrefix /home/dorines/project/log_files/ --quantMode GeneCounts --sjdbGTFtagExonParentGene transcript_id
-
+@
 
 
 
 * R script to run DESeq for differential expression analysis: run_DESeq_R.R
 
+@
 #!/usr/bin/Rscript
 
 # R script to run DESeq
@@ -80,3 +83,4 @@ cds = estimateDispersions(cds)
 res = nbinomTest(cds,"cond1", "cond2")
 res
 write.csv( res, file="DESeq_output.csv" )
+@
