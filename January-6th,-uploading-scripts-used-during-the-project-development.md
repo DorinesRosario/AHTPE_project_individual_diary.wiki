@@ -1,4 +1,4 @@
-****---> To generate the genome index file:****
+_****---> To generate the genome index file:****_
 
 ****#!/bin/bash****
 
@@ -30,7 +30,7 @@
 
 ****_________________________________________________________****
 
-****---> using STAR for reads mapping:****
+_****---> using STAR for reads mapping:****_
 
 ****#!/bin/bash****
 
@@ -61,7 +61,7 @@
 
 ****_________________________________________________________****
 
-****---> R script to run DESeq:****
+_****---> R script to run DESeq:****_
 
 ****#!/usr/bin/Rscript****
 
