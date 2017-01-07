@@ -54,7 +54,7 @@ module load FASTQC/0.11.5
 cd /home/dorines/project
 
 
-# following parameters indications from STAR manual to run it
+#following parameters indications from STAR manual to run it
 STAR --runThreadN 8 --genomeDir /pica/h1/dorines/project --readFilesIn /proj/b2015354/INBOX/C.Williams_16_02/P5501_202/160914_AH3C3JBCXY/P5501_202_S5_L001_R1_001.fastq.gz --readFilesCommand zcat --outFileNamePrefix /home/dorines/project/log_files/ --quantMode GeneCounts --sjdbGTFtagExonParentGene transcript_id
 @
 
