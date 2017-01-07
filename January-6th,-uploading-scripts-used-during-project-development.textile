@@ -34,9 +34,9 @@ STAR --runThreadN 8 --runMode genomeGenerate --genomeDir data/GRCh38/star_indice
 @
 #!/bin/bash
 
-# script to run STAR to perform alignment of the datasets using the index genome file previously created
+#script to run STAR to perform alignment of the datasets using the index genome file previously created
 
-# which the following parameters mean:
+#which the following parameters mean:
 #--runThreadN: number of threads
 #--genomeDir: genome index pathway
 #--readFilesIn: pathway to files with reads to be aligned, RNA-seq fastq files
