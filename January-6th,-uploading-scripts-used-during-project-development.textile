@@ -73,7 +73,6 @@ STAR --runThreadN 8 --genomeDir /pica/h1/dorines/project --readFilesIn /proj/b20
 library(DESeq)
 
 datafile = read.table("counts_lncRNAs.txt", header = TRUE)
-data = data [, -1]
 datafile = datafile[, -1]
 data1=datafile[,-5:-18]
 conds = c("cond1", "cond1", "cond2", "cond2")
