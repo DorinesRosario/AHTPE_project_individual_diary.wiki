@@ -2,6 +2,7 @@ I spent the last two days working on a script to run DESeq2, which I am uploadin
 
 ----> Script to run DESeq2
 
+@
 #!/usr/bin/Rscript
 
 #R script to run DESeq2 on counts matrix originated by STAR+HTSeq
@@ -21,3 +22,4 @@ dds <- DESeq(dds)
 res <- results(dds)
 res <- res[order(res$padj), ]
 write.csv(res, file = "DESeq2_output.csv")
+@
