@@ -139,7 +139,7 @@ res_table = topTable(fit, number = nrow(fit), coef=ncol(design))
 write.csv2(res_table, "limma_comp1_SW620_vs_SW480.csv")
 
 
-# Comparison 2: SW480+ER vs SW480
+#Comparison 2: SW480+ER vs SW480
 data = data_orig
 data = data[,-11:-18]
 data = data[,-5:-8]
@@ -155,7 +155,7 @@ res_table = topTable(fit, number = nrow(fit), coef=ncol(design))
 write.csv2(res_table, "limma_comp2_SW480_vs_SW480+ER.csv")
 
 
-# Comparison 3: SW620+ER+E2 vs. SW620+ER+DMSO
+#Comparison 3: SW620+ER+E2 vs. SW620+ER+DMSO
 data = data_orig
 data = data[,-17:-18]
 data = data[,-1:-12]
@@ -169,7 +169,7 @@ fit <- eBayes(fit, trend=TRUE)
 res_table = topTable(fit, number = nrow(fit), coef=ncol(design))
 write.csv2(res_table, "limma_comp3_SW620+ER+DMSO_vs_SW620+ER+E2.csv")
 
-# Comparison 4: SW620 vs SW620+ER
+#Comparison 4: SW620 vs SW620+ER
 data = data_orig
 data = data[,-7:-18]
 data = data[,-3:-4
