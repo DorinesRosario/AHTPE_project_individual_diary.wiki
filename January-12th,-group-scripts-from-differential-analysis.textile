@@ -1,7 +1,7 @@
 * Run DESeq on the mentioned comparisons:
 
 @
-# R script to run DESeq
+#R script to run DESeq
 
 #source("http://www.bioconductor.org/biocLite.R")
 #biocLite("DESeq")
@@ -115,7 +115,7 @@ write.csv(res, file = "DESeq2_comp4_SW620+ER+E2_vs_SW620+ER.csv")
 @
 
 
-* Run DESeq2 on the mentioned comparisons:
+* Run Limma on the mentioned comparisons:
 
 @
 #R-scipt for running limma:
