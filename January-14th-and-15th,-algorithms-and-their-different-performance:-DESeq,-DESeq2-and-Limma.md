@@ -1,6 +1,6 @@
 To better understand how each algorithm is built and consequently why it outputs differently the same input data when performing differential expression analysis, I have been reading (and re-reading) some pages that I found in the beginning of, when starting, the project. I am able to recognize that now, after execute the project and the several tasks, I can understand things that I have read before and that I did not have enough background to fully understand them, specially regarding the algorithms performance considering how they are built.
 
-Here I will present some notes that I have been collecting, presenting the respective webpages and papers from where I read it. This notes also has the aim of better preparation of myself for any interesting question that can possibly come up on the present presentation, regarding the algorithms performance and the results that the group obtained using them.
+Here I will present some notes that I have been collecting, presenting the respective webpages and papers from where I read it. This notes also has the aim of better preparation of myself for any interesting question that can possibly come up on the poster presentation, regarding the algorithms performance and the results that the group obtained using them.
 
 
 
